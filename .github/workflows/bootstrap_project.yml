@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# bootstrap_project.py
-"""
 Single-file project bootstrapper for MTG-sim EXE build.
 
 Usage:
